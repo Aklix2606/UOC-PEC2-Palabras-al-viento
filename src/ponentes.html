@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <include
+      src="./views/head.html"
+      locals='{"title": "Ponentes", "description": "Conoce a los ponentes de las jornadas literarias Palabras al viento."}'
+    ></include>
+  </head>
+  <body>
+    <include src="./views/header.html" locals='{"page": "ponentes"}'></include>
+    <main class="speakers">
+      <div class="container">
+        <header class="speakers__header">
+          <h1 class="speakers__title">Ponentes</h1>
+          <p class="speakers__lead">
+            Seis voces de la literatura, la edición, el guion y la ilustración
+            compartirán su oficio en charlas, talleres y una mesa redonda.
+          </p>
+        </header>
+        <ul class="speakers__list">
+          <li class="speakers__item">
+            <article class="speaker-card">
+              <picture class="speaker-card__media">
+                <source
+                  srcset="
+                    ./assets/images/speakers/elena-marin.jpg?as=webp&width=600
+                  "
+                  type="image/webp"
+                />
+                <img
+                  class="speaker-card__img"
+                  src="./assets/images/speakers/elena-marin.jpg?width=600"
+                  alt="Retrato de Elena Marín"
+                  width="600"
+                  height="450"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="speaker-card__body">
+                <span class="badge text-bg-primary speaker-card__badge"
+                  >Charla</span
+                >
+                <h2 class="speaker-card__name">Elena Marín</h2>
+                <p class="speaker-card__role">Novelista</p>
+                <p class="speaker-card__summary">
+                  Autora de cinco novelas ambientadas en la costa, su obra
+                  explora la memoria de los pueblos de pescadores.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-primary speaker-card__button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#bio-elena-marin"
+                >
+                  Ver biografía<span class="visually-hidden">
+                    de Elena Marín</span
+                  >
+                </button>
+              </div>
+            </article>
+          </li>
+          <li class="speakers__item">
+            <article class="speaker-card">
+              <picture class="speaker-card__media">
+                <source
+                  srcset="
+                    ./assets/images/speakers/tomas-ribas.jpg?as=webp&width=600
+                  "
+                  type="image/webp"
+                />
+                <img
+                  class="speaker-card__img"
+                  src="./assets/images/speakers/tomas-ribas.jpg?width=600"
+                  alt="Retrato de Tomás Ribas"
+                  width="600"
+                  height="450"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="speaker-card__body">
+                <span class="badge text-bg-secondary speaker-card__badge"
+                  >Taller</span
+                >
+                <h2 class="speaker-card__name">Tomás Ribas</h2>
+                <p class="speaker-card__role">Poeta</p>
+                <p class="speaker-card__summary">
+                  Poeta y rapsoda, lleva veinte años llevando la poesía a bares,
+                  plazas y escuelas.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-primary speaker-card__button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#bio-tomas-ribas"
+                >
+                  Ver biografía<span class="visually-hidden">
+                    de Tomás Ribas</span
+                  >
+                </button>
+              </div>
+            </article>
+          </li>
+          <li class="speakers__item">
+            <article class="speaker-card">
+              <picture class="speaker-card__media">
+                <source
+                  srcset="
+                    ./assets/images/speakers/lucia-ferrer.jpg?as=webp&width=600
+                  "
+                  type="image/webp"
+                />
+                <img
+                  class="speaker-card__img"
+                  src="./assets/images/speakers/lucia-ferrer.jpg?width=600"
+                  alt="Retrato de Lucía Ferrer"
+                  width="600"
+                  height="450"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="speaker-card__body">
+                <span class="badge text-bg-primary speaker-card__badge"
+                  >Charla</span
+                >
+                <h2 class="speaker-card__name">Lucía Ferrer</h2>
+                <p class="speaker-card__role">Editora</p>
+                <p class="speaker-card__summary">
+                  Directora de una editorial independiente, ha descubierto a
+                  varios autores premiados.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-primary speaker-card__button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#bio-lucia-ferrer"
+                >
+                  Ver biografía<span class="visually-hidden">
+                    de Lucía Ferrer</span
+                  >
+                </button>
+              </div>
+            </article>
+          </li>
+          <li class="speakers__item">
+            <article class="speaker-card">
+              <picture class="speaker-card__media">
+                <source
+                  srcset="
+                    ./assets/images/speakers/andres-sole.jpg?as=webp&width=600
+                  "
+                  type="image/webp"
+                />
+                <img
+                  class="speaker-card__img"
+                  src="./assets/images/speakers/andres-sole.jpg?width=600"
+                  alt="Retrato de Andrés Solé"
+                  width="600"
+                  height="450"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="speaker-card__body">
+                <span class="badge text-bg-secondary speaker-card__badge"
+                  >Taller</span
+                >
+                <h2 class="speaker-card__name">Andrés Solé</h2>
+                <p class="speaker-card__role">Guionista</p>
+                <p class="speaker-card__summary">
+                  Guionista de cine y televisión, ha adaptado al formato
+                  audiovisual obras de autores clásicos.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-primary speaker-card__button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#bio-andres-sole"
+                >
+                  Ver biografía<span class="visually-hidden">
+                    de Andrés Solé</span
+                  >
+                </button>
+              </div>
+            </article>
+          </li>
+          <li class="speakers__item">
+            <article class="speaker-card">
+              <picture class="speaker-card__media">
+                <source
+                  srcset="
+                    ./assets/images/speakers/nuria-castells.jpg?as=webp&width=600
+                  "
+                  type="image/webp"
+                />
+                <img
+                  class="speaker-card__img"
+                  src="./assets/images/speakers/nuria-castells.jpg?width=600"
+                  alt="Retrato de Nuria Castells"
+                  width="600"
+                  height="450"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="speaker-card__body">
+                <span class="badge text-bg-secondary speaker-card__badge"
+                  >Taller</span
+                >
+                <h2 class="speaker-card__name">Nuria Castells</h2>
+                <p class="speaker-card__role">Ilustradora</p>
+                <p class="speaker-card__summary">
+                  Ilustradora de libros infantiles, combina acuarela y collage
+                  en sus álbumes.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-primary speaker-card__button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#bio-nuria-castells"
+                >
+                  Ver biografía<span class="visually-hidden">
+                    de Nuria Castells</span
+                  >
+                </button>
+              </div>
+            </article>
+          </li>
+          <li class="speakers__item">
+            <article class="speaker-card">
+              <picture class="speaker-card__media">
+                <source
+                  srcset="
+                    ./assets/images/speakers/pablo-herrero.jpg?as=webp&width=600
+                  "
+                  type="image/webp"
+                />
+                <img
+                  class="speaker-card__img"
+                  src="./assets/images/speakers/pablo-herrero.jpg?width=600"
+                  alt="Retrato de Pablo Herrero"
+                  width="600"
+                  height="450"
+                  loading="lazy"
+                />
+              </picture>
+              <div class="speaker-card__body">
+                <span class="badge text-bg-light speaker-card__badge"
+                  >Mesa redonda</span
+                >
+                <h2 class="speaker-card__name">Pablo Herrero</h2>
+                <p class="speaker-card__role">Crítico literario</p>
+                <p class="speaker-card__summary">
+                  Crítico en prensa y radio, preside el jurado del concurso de
+                  relato corto.
+                </p>
+                <button
+                  type="button"
+                  class="btn btn-outline-primary speaker-card__button"
+                  data-bs-toggle="modal"
+                  data-bs-target="#bio-pablo-herrero"
+                >
+                  Ver biografía<span class="visually-hidden">
+                    de Pablo Herrero</span
+                  >
+                </button>
+              </div>
+            </article>
+          </li>
+        </ul>
+        <p class="speakers__note">
+          Iremos anunciando nuevos ponentes en las próximas semanas.
+        </p>
+      </div>
+    </main>
+    <include src="./views/footer.html" locals='{"page": "ponentes"}'></include>
+
+    <!-- Speaker biographies (Bootstrap modals, opened from each card) -->
+    <div
+      class="modal fade"
+      id="bio-elena-marin"
+      tabindex="-1"
+      aria-labelledby="bio-elena-marin-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="bio-elena-marin-title">
+              Elena Marín
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              Elena Marín (1978) es autora de cinco novelas, todas ambientadas
+              en pueblos de la costa mediterránea. Su primera obra,
+              <cite>La marea baja</cite>, recibió el premio a la mejor ópera
+              prima y se ha traducido a seis idiomas.
+            </p>
+            <p>
+              En la charla inaugural hablará de cómo el paisaje se convierte en
+              personaje y de la documentación que hay detrás de cada una de sus
+              historias.
+            </p>
+            <dl class="speaker-session">
+              <dt class="speaker-session__term">Sesión</dt>
+              <dd class="speaker-session__detail">
+                Charla: «Escribir desde el mar»
+              </dd>
+              <dt class="speaker-session__term">Cuándo</dt>
+              <dd class="speaker-session__detail">Viernes, 10:00</dd>
+              <dt class="speaker-session__term">Dónde</dt>
+              <dd class="speaker-session__detail">
+                Auditorio de la biblioteca
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="bio-tomas-ribas"
+      tabindex="-1"
+      aria-labelledby="bio-tomas-ribas-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="bio-tomas-ribas-title">
+              Tomás Ribas
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              Tomás Ribas ha publicado siete poemarios y es una de las voces más
+              conocidas de los recitales en directo. Ha dirigido ciclos de
+              poesía en bibliotecas y centros cívicos de toda la comarca.
+            </p>
+            <p>
+              En su taller, los participantes trabajarán la respiración, el
+              ritmo y la presencia escénica para leer en público sus propios
+              textos.
+            </p>
+            <dl class="speaker-session">
+              <dt class="speaker-session__term">Sesión</dt>
+              <dd class="speaker-session__detail">
+                Taller: «Poesía en voz alta»
+              </dd>
+              <dt class="speaker-session__term">Cuándo</dt>
+              <dd class="speaker-session__detail">Viernes, 17:00</dd>
+              <dt class="speaker-session__term">Dónde</dt>
+              <dd class="speaker-session__detail">Sala 2</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="bio-lucia-ferrer"
+      tabindex="-1"
+      aria-labelledby="bio-lucia-ferrer-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="bio-lucia-ferrer-title">
+              Lucía Ferrer
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              Lucía Ferrer fundó hace quince años una editorial independiente
+              especializada en narrativa contemporánea. Ha editado a más de cien
+              autores, varios de ellos premiados.
+            </p>
+            <p>
+              Explicará qué ocurre desde que un manuscrito llega a una editorial
+              hasta que el libro está en las librerías: lectura, contrato,
+              edición, diseño y distribución.
+            </p>
+            <dl class="speaker-session">
+              <dt class="speaker-session__term">Sesión</dt>
+              <dd class="speaker-session__detail">
+                Charla: «Del manuscrito a la librería»
+              </dd>
+              <dt class="speaker-session__term">Cuándo</dt>
+              <dd class="speaker-session__detail">Sábado, 10:00</dd>
+              <dt class="speaker-session__term">Dónde</dt>
+              <dd class="speaker-session__detail">
+                Auditorio de la biblioteca
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="bio-andres-sole"
+      tabindex="-1"
+      aria-labelledby="bio-andres-sole-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="bio-andres-sole-title">
+              Andrés Solé
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              Andrés Solé ha escrito guiones para series de televisión y
+              largometrajes, y es especialista en adaptaciones literarias.
+              Imparte clases de escritura de guion en varias escuelas de cine.
+            </p>
+            <p>
+              En el taller, cada participante convertirá un relato breve en una
+              escena de guion, aprendiendo a pensar en imágenes y diálogos.
+            </p>
+            <dl class="speaker-session">
+              <dt class="speaker-session__term">Sesión</dt>
+              <dd class="speaker-session__detail">
+                Taller: «Del relato al guion»
+              </dd>
+              <dt class="speaker-session__term">Cuándo</dt>
+              <dd class="speaker-session__detail">Sábado, 17:00</dd>
+              <dt class="speaker-session__term">Dónde</dt>
+              <dd class="speaker-session__detail">Sala 2</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="bio-nuria-castells"
+      tabindex="-1"
+      aria-labelledby="bio-nuria-castells-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="bio-nuria-castells-title">
+              Nuria Castells
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              Nuria Castells ha ilustrado más de treinta álbumes infantiles y ha
+              expuesto su obra en ferias internacionales del libro. Su técnica
+              combina acuarela, collage y tipografía.
+            </p>
+            <p>
+              Su taller muestra cómo texto e imagen se reparten el relato en un
+              álbum ilustrado. Está pensado para todos los públicos y no hace
+              falta saber dibujar.
+            </p>
+            <dl class="speaker-session">
+              <dt class="speaker-session__term">Sesión</dt>
+              <dd class="speaker-session__detail">Taller: «Álbum ilustrado»</dd>
+              <dt class="speaker-session__term">Cuándo</dt>
+              <dd class="speaker-session__detail">Domingo, 11:00</dd>
+              <dt class="speaker-session__term">Dónde</dt>
+              <dd class="speaker-session__detail">Sala 1</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="bio-pablo-herrero"
+      tabindex="-1"
+      aria-labelledby="bio-pablo-herrero-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-4" id="bio-pablo-herrero-title">
+              Pablo Herrero
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              Pablo Herrero escribe crítica literaria en prensa desde hace dos
+              décadas y dirige un programa de libros en la radio local. Ha
+              formado parte del jurado de varios premios literarios.
+            </p>
+            <p>
+              Moderará la mesa redonda de clausura con el resto de ponentes y
+              presidirá el jurado del concurso de relato corto, cuyo fallo se
+              anunciará al final de la sesión.
+            </p>
+            <dl class="speaker-session">
+              <dt class="speaker-session__term">Sesión</dt>
+              <dd class="speaker-session__detail">
+                Mesa redonda: «Mesa redonda y presidente del jurado»
+              </dd>
+              <dt class="speaker-session__term">Cuándo</dt>
+              <dd class="speaker-session__detail">Domingo, 18:00</dd>
+              <dt class="speaker-session__term">Dónde</dt>
+              <dd class="speaker-session__detail">
+                Auditorio de la biblioteca
+              </dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

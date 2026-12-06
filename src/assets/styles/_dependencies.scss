@@ -1,0 +1,29 @@
+/**
+ * Import any npm dependencies in this file
+ * see commented examples below
+ */
+
+// @import "some-node-module";
+// @import "@some-company/some-node-module";
+
+/**
+ * npm dependencies, all inside the "vendor" cascade layer.
+ */
+@use "sass:meta";
+@use "settings/bootstrap" as bs;
+@use "@fortawesome/fontawesome-free/scss/variables" with (
+  $font-path: "../../../node_modules/@fortawesome/fontawesome-free/webfonts"
+);
+
+@layer vendor {
+  // Bootstrap, configured with the project palette and fonts
+  @include meta.load-css("bootstrap/scss/bootstrap", $with: bs.$config);
+
+  // GLightbox: the .css extension is required for Parcel to resolve the file
+  @include meta.load-css("glightbox/dist/css/glightbox.css");
+
+  // Font Awesome: core + solid and brands styles
+  @include meta.load-css("@fortawesome/fontawesome-free/scss/fontawesome");
+  @include meta.load-css("@fortawesome/fontawesome-free/scss/solid");
+  @include meta.load-css("@fortawesome/fontawesome-free/scss/brands");
+}

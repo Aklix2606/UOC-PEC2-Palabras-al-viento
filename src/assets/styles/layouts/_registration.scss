@@ -1,0 +1,83 @@
+@use "../settings" as s;
+@use "../tools" as t;
+
+@layer layouts {
+  .registration {
+    // New color formats. Base accent in hex; a more vivid display-p3
+    // version replaces it on wide-gamut screens that support it.
+    --registration-accent: #{s.$terracotta};
+    --registration-tint: color-mix(
+      in oklab,
+      var(--registration-accent) 3%,
+      #{s.$paper}
+    );
+    --registration-band: color-mix(in oklab, #{s.$sand} 40%, #{s.$paper});
+
+    @supports (color: color(display-p3 1 0 0)) {
+      --registration-accent: color(display-p3 0.72 0.25 0.13);
+    }
+
+    // Header: at least 60% of the small viewport, so it does not jump
+    // when the mobile browser toolbars appear or disappear
+    &__hero {
+      display: grid;
+      place-content: center;
+      min-block-size: 60vh;
+      min-block-size: 60svh;
+      padding-block: t.rem(64px);
+      text-align: center;
+      background-color: var(--registration-tint);
+    }
+
+    &__kicker {
+      margin-block-end: t.rem(8px);
+      font-size: t.rem(14px);
+      font-weight: 600;
+      color: var(--registration-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    &__title {
+      font-size: clamp(2.5rem, 1.5rem + 5vw, 4.5rem);
+    }
+
+    &__lead {
+      max-inline-size: 36ch;
+      margin: t.rem(16px) auto t.rem(32px);
+      font-size: t.rem(20px);
+      color: s.$slate;
+    }
+
+    &__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: t.rem(12px);
+      justify-content: center;
+    }
+
+    // Each section is a size container: headings scale with it (cqi units)
+    &__section {
+      padding-block: t.rem(64px);
+      container-type: inline-size;
+
+      &--form {
+        background-color: var(--registration-band);
+      }
+    }
+
+    &__heading {
+      margin-block-end: t.rem(24px);
+      font-size: clamp(1.75rem, 1rem + 3cqi, 2.5rem);
+    }
+
+    &__narrow {
+      max-inline-size: t.rem(720px);
+      margin-inline: auto;
+    }
+
+    &__note {
+      color: s.$slate;
+    }
+  }
+}

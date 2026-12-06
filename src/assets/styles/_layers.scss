@@ -1,0 +1,6 @@
+/**
+ * Cascade layer order.
+ * Loaded first so the order is fixed before any layer is used.
+ * vendor (Bootstrap + Reboot) acts as the reset; own code always wins over it.
+ */
+@layer vendor, base, objects, components, layouts, utilities;

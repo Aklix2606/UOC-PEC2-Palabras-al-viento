@@ -1,0 +1,35 @@
+{
+  "extends": [
+    "stylelint-config-standard-scss",
+    "stylelint-config-recess-order"
+  ],
+  "plugins": ["stylelint-selector-bem-pattern"],
+  "ignoreFiles": ["dist/**", "node_modules/**"],
+  "rules": {
+    "plugin/selector-bem-pattern": {
+      "preset": "bem",
+      "implicitComponents": [
+        "src/assets/styles/components/**/*.scss",
+        "src/assets/styles/layouts/**/*.scss"
+      ]
+    },
+    "selector-class-pattern": [
+      "^(o-|u-)?[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      {
+        "resolveNestedSelectors": true,
+        "message": "Expected class selector \"%s\" to follow BEM (block__element--modifier), with optional o- or u- prefix"
+      }
+    ],
+    "selector-max-id": 0,
+    "selector-no-qualifying-type": true,
+    "max-nesting-depth": [
+      3,
+      {
+        "ignoreAtRules": ["media", "container", "supports", "include"]
+      }
+    ],
+    "selector-max-compound-selectors": 3,
+    "declaration-no-important": true,
+    "color-named": "never"
+  }
+}

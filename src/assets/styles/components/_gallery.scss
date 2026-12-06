@@ -1,0 +1,59 @@
+@use "../settings" as s;
+@use "../tools" as t;
+
+@layer components {
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+    gap: t.rem(16px);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+
+    // Each item is a container: the caption size follows the item width
+    &__item {
+      container-type: inline-size;
+    }
+
+    &__link {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      color: s.$paper;
+      text-decoration: none;
+      cursor: zoom-in;
+      border-radius: t.rem(8px);
+    }
+
+    &__img {
+      display: block;
+      inline-size: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    &__caption {
+      position: absolute;
+      inset-block-end: 0;
+      inset-inline: 0;
+      padding: t.rem(8px) t.rem(12px);
+      font-size: clamp(0.875rem, 5cqi, 1.125rem);
+      font-weight: 600;
+      background-color: color-mix(in oklch, #{s.$ink} 75%, transparent);
+    }
+
+    &__link:hover &__caption {
+      background-color: s.$ink;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      &__img {
+        transition: transform 0.3s ease;
+      }
+
+      &__link:hover &__img {
+        transform: scale(1.05);
+      }
+    }
+  }
+}

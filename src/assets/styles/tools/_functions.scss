@@ -1,0 +1,7 @@
+@use "sass:math";
+@use "../settings/typography" as t;
+
+// Converts a px value into rem: rem(24px) → 1.5rem
+@function rem($px) {
+  @return math.div($px, t.$font-size-root) * 1rem;
+}

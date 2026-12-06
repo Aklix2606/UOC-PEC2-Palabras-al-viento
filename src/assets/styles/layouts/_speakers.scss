@@ -1,0 +1,54 @@
+@use "../settings" as s;
+@use "../tools" as t;
+
+$list-gap: t.rem(32px);
+
+@layer layouts {
+  .speakers {
+    padding-block: t.rem(48px) t.rem(64px);
+
+    &__header {
+      max-inline-size: t.rem(640px);
+      margin-block-end: t.rem(48px);
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    &__lead {
+      margin: 0;
+      font-size: t.rem(20px);
+      color: s.$slate;
+    }
+
+    // Speaker grid built with flex (no Bootstrap .row / .col-*)
+    &__list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: $list-gap;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    // Mobile first: 1 column → 2 (md) → 3 (lg).
+    // Each item is a size container, so the card adapts to its own width.
+    &__item {
+      flex: 1 1 100%;
+      container-type: inline-size;
+
+      @include t.mq(md) {
+        flex: 0 0 calc((100% - #{$list-gap}) / 2);
+      }
+
+      @include t.mq(lg) {
+        flex-basis: calc((100% - 2 * #{$list-gap}) / 3);
+      }
+    }
+
+    &__note {
+      margin-block: t.rem(48px) 0;
+      color: s.$slate;
+      text-align: center;
+    }
+  }
+}

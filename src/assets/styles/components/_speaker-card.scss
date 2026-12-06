@@ -1,0 +1,80 @@
+@use "../settings" as s;
+@use "../tools" as t;
+
+@layer components {
+  .speaker-card {
+    display: flex;
+    flex-direction: column;
+    block-size: 100%;
+
+    &__media {
+      display: block;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background-color: s.$sand;
+      border-radius: t.rem(8px);
+    }
+
+    &__img {
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+
+    &__body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      gap: t.rem(8px);
+      align-items: flex-start;
+      padding-block-start: t.rem(16px);
+    }
+
+    &__name {
+      margin: 0;
+      font-size: t.rem(24px);
+    }
+
+    &__role {
+      margin: 0;
+      font-weight: 600;
+      color: s.$terracotta;
+    }
+
+    &__summary {
+      margin: 0;
+      color: s.$slate;
+    }
+
+    // Pushes the button to the bottom so all cards in a row line up
+    &__button {
+      margin-block-start: auto;
+    }
+
+    // Subtle zoom on hover, only if the user has not asked for reduced motion
+    @media (prefers-reduced-motion: no-preference) {
+      &__img {
+        transition: transform 0.3s ease;
+      }
+
+      &:hover &__img {
+        transform: scale(1.04);
+      }
+    }
+
+    // Wide container (e.g. one column on a tablet): photo left, text right
+    @container (min-width: 30rem) {
+      flex-direction: row;
+      gap: t.rem(24px);
+      align-items: center;
+
+      &__media {
+        flex: 0 0 45%;
+      }
+
+      &__body {
+        padding-block-start: 0;
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+@use "sass:map";
+@use "../settings/breakpoints" as b;
+
+// Mobile-first media query: @include mq(md) { ... }
+@mixin mq($name) {
+  @if not map.has-key(b.$breakpoints, $name) {
+    @error "Unknown breakpoint: #{$name}";
+  }
+
+  @media (min-width: map.get(b.$breakpoints, $name)) {
+    @content;
+  }
+}

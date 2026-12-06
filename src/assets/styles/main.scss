@@ -1,0 +1,42 @@
+/**
+ * Use this file to import partials.
+ * Do not include SCSS code in this file.
+ */
+
+/**
+ * Cascade layer order (must be first)
+ */
+@use "layers";
+
+/**
+ * Import dependencies
+ */
+@use "dependencies";
+
+/**
+ * Base styles for HTML elements
+ */
+@use "elements/base";
+
+/**
+ * Components (shared by all pages)
+ */
+@use "components/site-header";
+@use "components/site-footer";
+@use "components/speaker-card";
+@use "components/speaker-session";
+@use "components/entry-form";
+@use "components/gallery";
+
+/**
+ * Import layouts
+ * It's a best practice to use a different partial for each page
+ */
+@use "layouts/home";
+@use "layouts/speakers";
+@use "layouts/article";
+@use "layouts/registration";
+
+/**
+ * Do NOT include anything else in this file!
+ */

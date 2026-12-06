@@ -1,0 +1,31 @@
+@use "../settings" as s;
+@use "../tools" as t;
+
+@layer components {
+  .site-header {
+    background-color: s.$paper;
+    border-block-end: t.rem(1px) solid s.$sand;
+
+    &__brand {
+      display: inline-flex;
+      gap: t.rem(8px);
+      align-items: center;
+      font-family: s.$font-heading;
+      font-weight: 600;
+    }
+
+    &__icon {
+      color: s.$terracotta;
+    }
+  }
+
+  // Current page (aria-current is set per page through the include locals).
+  // Written unnested: Stylelint's selector-no-qualifying-type misreads
+  // "&__link[attr]" as a type selector (false positive).
+  .site-header__link[aria-current="page"] {
+    color: s.$terracotta;
+    text-decoration: underline;
+    text-decoration-thickness: t.rem(2px);
+    text-underline-offset: t.rem(6px);
+  }
+}

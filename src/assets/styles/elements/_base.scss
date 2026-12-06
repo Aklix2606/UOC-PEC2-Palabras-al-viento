@@ -1,0 +1,52 @@
+/**
+ * Base: default styles for bare HTML elements (no classes).
+ * Bootstrap's Reboot (vendor layer) already normalises them;
+ * this layer only adds the project's own typographic details.
+ */
+@use "../settings" as s;
+@use "../tools" as t;
+
+@layer base {
+  // Sticky footer: main grows so the footer stays at the bottom on short pages
+  body {
+    display: flex;
+    flex-direction: column;
+    min-block-size: 100dvh;
+  }
+
+  main {
+    flex: 1 0 auto;
+  }
+
+  // Balanced line breaks in headings, fewer orphans in paragraphs
+  :where(h1, h2, h3, h4, h5, h6) {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    text-decoration-thickness: from-font;
+    text-underline-offset: 0.2em;
+  }
+
+  img,
+  picture,
+  svg {
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+
+  // Visible focus ring in the accent color for keyboard users
+  :focus-visible {
+    outline: t.rem(2px) solid s.$terracotta;
+    outline-offset: t.rem(2px);
+  }
+
+  ::selection {
+    color: s.$ink;
+    background-color: s.$sand;
+  }
+}

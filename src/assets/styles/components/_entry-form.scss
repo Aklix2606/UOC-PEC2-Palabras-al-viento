@@ -1,0 +1,63 @@
+@use "../settings" as s;
+@use "../tools" as t;
+
+@layer components {
+  .entry-form {
+    // Status colors in OKLCH: same lightness, only the hue changes
+    --entry-form-error: oklch(50% 0.17 28deg);
+    --entry-form-valid: oklch(50% 0.12 150deg);
+
+    display: grid;
+    gap: t.rem(24px);
+    container: entry-form / inline-size;
+
+    // Name + email: stacked, side by side when the form is wide enough
+    &__row {
+      display: grid;
+      gap: t.rem(24px);
+
+      @container entry-form (min-width: 32rem) {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    // Reset the browser styles of <fieldset>
+    &__field {
+      min-inline-size: 0;
+      padding: 0;
+      margin: 0;
+      border: 0;
+    }
+
+    // Same look as the other labels (Reboot gives <legend> a large size)
+    &__legend {
+      float: none;
+      margin-block-end: t.rem(8px);
+      font-size: 1rem;
+    }
+
+    &__error {
+      display: none;
+      margin: t.rem(6px) 0 0;
+      font-size: t.rem(14px);
+      color: var(--entry-form-error);
+    }
+
+    &__submit {
+      justify-self: start;
+    }
+  }
+
+  // :user-invalid only matches after the user has interacted with the field
+  .entry-form__field:has(:user-invalid) .entry-form__error {
+    display: block;
+  }
+
+  .entry-form__field :user-invalid {
+    border-color: var(--entry-form-error);
+  }
+
+  .entry-form__field :user-valid {
+    border-color: var(--entry-form-valid);
+  }
+}

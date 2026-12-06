@@ -1,0 +1,22 @@
+@use "../settings" as s;
+@use "../tools" as t;
+
+@layer components {
+  // Session details inside each speaker's biography modal
+  .speaker-session {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: t.rem(8px) t.rem(16px);
+    padding-block-start: t.rem(16px);
+    margin: t.rem(24px) 0 0;
+    border-block-start: t.rem(1px) solid s.$sand;
+
+    &__term {
+      font-weight: 600;
+    }
+
+    &__detail {
+      margin: 0;
+    }
+  }
+}

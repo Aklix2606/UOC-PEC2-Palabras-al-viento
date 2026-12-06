@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <include
+      src="./views/head.html"
+      locals='{"title": "Las jornadas", "description": "Toda la información sobre las jornadas literarias Palabras al viento."}'
+    ></include>
+  </head>
+  <body>
+    <include src="./views/header.html" locals='{"page": "jornadas"}'></include>
+    <main>
+      <article class="article">
+        <header class="article__hero">
+          <div class="container">
+            <i
+              class="fa-solid fa-book-open article__icon"
+              aria-hidden="true"
+            ></i>
+            <p class="article__kicker">Nota de prensa</p>
+            <h1 class="article__title">
+              Vuelven las jornadas Palabras al viento
+            </h1>
+            <p class="article__meta">
+              Por la Comisión organizadora de Vetusta ·
+              <time datetime="2027-01-15">15 de enero de 2027</time>
+            </p>
+          </div>
+        </header>
+
+        <div class="container">
+          <div class="article__content">
+            <div class="article__intro">
+              <p class="article__lead">
+                Tres días para leer, escribir y escuchar a quienes hacen de las
+                palabras su oficio.
+              </p>
+              <p>
+                Las jornadas literarias Palabras al viento vuelven a la
+                biblioteca municipal de Vetusta con un programa de charlas,
+                talleres y una mesa redonda, y con la convocatoria de un
+                concurso de relato corto abierto a todo el mundo. La entrada a
+                todas las actividades es libre y gratuita hasta completar el
+                aforo.
+              </p>
+            </div>
+
+            <h2 class="visually-hidden">Qué encontrarás</h2>
+            <ol class="article__steps">
+              <li class="article__step">
+                <h3 class="article__step-title">Charlas</h3>
+                <p class="article__step-text">
+                  Una novelista y una editora explican cómo nace una historia y
+                  qué camino recorre hasta llegar a las librerías.
+                </p>
+              </li>
+              <li class="article__step">
+                <h3 class="article__step-title">Talleres</h3>
+                <p class="article__step-text">
+                  Sesiones prácticas de poesía en voz alta, guion y álbum
+                  ilustrado, con plazas limitadas y abiertas a todos los
+                  niveles.
+                </p>
+              </li>
+              <li class="article__step">
+                <h3 class="article__step-title">Concurso de relato corto</h3>
+                <p class="article__step-text">
+                  Relatos de hasta 1.500 palabras sobre el tema «Lo que se llevó
+                  el viento». El fallo se anunciará en la clausura.
+                </p>
+              </li>
+            </ol>
+
+            <h2>Para quién son las jornadas</h2>
+            <p>
+              El programa está pensado para cualquier persona a la que le guste
+              leer o que alguna vez haya querido escribir. No hace falta
+              experiencia previa: las charlas son divulgativas y los talleres
+              parten de cero. En especial, invitamos a:
+            </p>
+            <ul>
+              <li>Lectores y lectoras de todas las edades.</li>
+              <li>Personas que escriben y quieren dar el paso de publicar.</li>
+              <li>Docentes que buscan ideas para sus clases.</li>
+              <li>
+                Familias, con un taller de álbum ilustrado pensado para ellas.
+              </li>
+            </ul>
+
+            <figure class="article__figure article__figure--wide">
+              <a
+                class="glightbox article__zoom"
+                href="./assets/images/article/biblioteca.jpg?width=1600"
+                data-description="La sala principal de la biblioteca acoge las charlas y la mesa redonda."
+                aria-label="Ampliar la foto de la sala principal de la biblioteca"
+              >
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/article/biblioteca.jpg?as=webp&width=1200
+                    "
+                    type="image/webp"
+                  />
+                  <img
+                    class="article__img"
+                    src="./assets/images/article/biblioteca.jpg?width=1200"
+                    alt="Público sentado escuchando una charla en la biblioteca"
+                    width="1200"
+                    height="675"
+                    loading="lazy"
+                  />
+                </picture>
+              </a>
+              <figcaption class="article__caption">
+                La sala principal de la biblioteca acoge las charlas y la mesa
+                redonda.
+              </figcaption>
+            </figure>
+
+            <p>
+              Esta edición reúne a seis profesionales de la literatura, la
+              edición, el guion y la ilustración. Cada uno de ellos compartirá
+              su manera de trabajar y responderá a las preguntas del público al
+              final de su sesión. Puedes conocerlos a todos en la página de
+              <a href="./ponentes.html">ponentes</a>.
+            </p>
+
+            <blockquote class="article__quote">
+              <p>
+                Escribir es aprender a mirar despacio. Unas jornadas así son una
+                excusa perfecta para detenerse y escuchar.
+              </p>
+              <footer><cite>Elena Marín</cite>, novelista</footer>
+            </blockquote>
+
+            <p>
+              La charla inaugural correrá a cargo de Elena Marín, que hablará de
+              cómo el paisaje de la costa se ha convertido en el centro de sus
+              novelas. A continuación empezarán los talleres, que se repartirán
+              entre la tarde del viernes y el fin de semana.
+            </p>
+
+            <figure class="article__figure">
+              <a
+                class="glightbox article__zoom"
+                href="./assets/images/article/escritura.jpg?width=1600"
+                aria-label="Ampliar la foto de una libreta y una pluma"
+              >
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/article/escritura.jpg?as=webp&width=900
+                    "
+                    type="image/webp"
+                  />
+                  <img
+                    class="article__img"
+                    src="./assets/images/article/escritura.jpg?width=900"
+                    alt="Manos escribiendo a mano en una libreta"
+                    width="900"
+                    height="600"
+                    loading="lazy"
+                  />
+                </picture>
+              </a>
+            </figure>
+
+            <h2>El concurso de relato corto</h2>
+            <p>
+              Paralelamente a las jornadas se convoca un concurso de relato
+              corto en dos categorías: juvenil, de 14 a 17 años, y adulta. El
+              jurado, presidido por el crítico Pablo Herrero, valorará la
+              originalidad, el uso del lenguaje y la relación con el tema
+              propuesto.
+            </p>
+            <p>
+              Las bases completas y el formulario de participación están en la
+              página de <a href="./inscripcion.html">inscripción</a>. Os
+              esperamos con ganas de leer vuestras historias.
+            </p>
+          </div>
+        </div>
+      </article>
+    </main>
+    <include src="./views/footer.html" locals='{"page": "jornadas"}'></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

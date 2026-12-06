@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <include
+      src="./views/head.html"
+      locals='{"title": "Inicio", "description": "Jornadas literarias y concurso de relato corto Palabras al viento: charlas, talleres y una mesa redonda del 12 al 14 de marzo de 2027."}'
+    ></include>
+  </head>
+  <body>
+    <include src="./views/header.html" locals='{"page": "home"}'></include>
+    <main class="home">
+      <div class="container">
+        <div class="home__poster">
+          <p class="home__motto">Leer · Escribir · Escuchar</p>
+
+          <h1 class="home__title">
+            <span class="home__title-line">Palabras</span>
+            <span class="home__title-line">al viento</span>
+          </h1>
+
+          <picture class="home__media">
+            <source
+              srcset="./assets/images/home/poster.jpg?as=webp&width=800"
+              type="image/webp"
+            />
+            <img
+              class="home__img"
+              src="./assets/images/home/poster.jpg?width=800"
+              alt="Libro abierto flotando en el aire con las páginas desplegadas"
+              width="800"
+              height="1000"
+            />
+          </picture>
+
+          <p class="home__date">
+            <span class="home__date-days">
+              <time datetime="2027-03-12">12</time>–<time datetime="2027-03-14"
+                >14 de marzo</time
+              >
+            </span>
+            <span class="home__date-place">
+              Biblioteca de Vetusta · Entrada libre
+            </span>
+          </p>
+
+          <p class="home__intro">
+            Jornadas literarias y concurso de relato corto: tres días de
+            charlas, talleres y una mesa redonda para leer, escribir y escuchar
+            a quienes hacen de las palabras su oficio.
+          </p>
+
+          <nav class="home__links" aria-label="Secciones de las jornadas">
+            <ul class="home__list">
+              <li>
+                <a class="home__link" href="./ponentes.html">
+                  <span class="home__link-title">6 ponentes</span>
+                  <span class="home__link-text"
+                    >Novela, poesía, edición, guion e ilustración</span
+                  >
+                  <i
+                    class="fa-solid fa-arrow-right home__link-icon"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </li>
+              <li>
+                <a class="home__link" href="./jornadas.html">
+                  <span class="home__link-title">Las jornadas</span>
+                  <span class="home__link-text"
+                    >Programa, charlas y talleres</span
+                  >
+                  <i
+                    class="fa-solid fa-arrow-right home__link-icon"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="home__link home__link--highlight"
+                  href="./inscripcion.html"
+                >
+                  <span class="home__link-title">Concurso · Inscríbete</span>
+                  <span class="home__link-text"
+                    >Plazo hasta el 28 de febrero</span
+                  >
+                  <i
+                    class="fa-solid fa-arrow-right home__link-icon"
+                    aria-hidden="true"
+                  ></i>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </main>
+    <include src="./views/footer.html" locals='{"page": "home"}'></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <include
+      src="./views/head.html"
+      locals='{"title": "Inscripción", "description": "Inscríbete en el concurso literario Palabras al viento."}'
+    ></include>
+  </head>
+  <body>
+    <include
+      src="./views/header.html"
+      locals='{"page": "inscripcion"}'
+    ></include>
+    <main class="registration">
+      <header class="registration__hero">
+        <div class="container">
+          <p class="registration__kicker">Concurso de relato corto</p>
+          <h1 class="registration__title">Inscripción</h1>
+          <p class="registration__lead">
+            Envía tu relato antes del 28 de febrero y apúntate a los talleres de
+            las jornadas. Participar es gratuito.
+          </p>
+          <div class="registration__actions">
+            <a class="btn btn-primary btn-lg" href="#formulario">
+              <i class="fa-solid fa-pen-nib" aria-hidden="true"></i>
+              Inscribirme
+            </a>
+            <a class="btn btn-outline-secondary btn-lg" href="#bases">
+              <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+              Leer las bases
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <section
+        class="registration__section"
+        id="bases"
+        aria-labelledby="bases-title"
+      >
+        <div class="container">
+          <div class="registration__narrow">
+            <h2 class="registration__heading" id="bases-title">
+              Bases del concurso
+            </h2>
+            <div class="accordion" id="bases-accordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#bases-participantes"
+                    aria-expanded="true"
+                    aria-controls="bases-participantes"
+                  >
+                    Participantes
+                  </button>
+                </h3>
+                <div
+                  id="bases-participantes"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#bases-accordion"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      Puede participar cualquier persona a partir de 14 años
+                      residente en España, en una de estas dos categorías:
+                    </p>
+                    <ul>
+                      <li>Juvenil: de 14 a 17 años.</li>
+                      <li>Adulta: a partir de 18 años.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#bases-tema"
+                    aria-expanded="false"
+                    aria-controls="bases-tema"
+                  >
+                    Tema y extensión
+                  </button>
+                </h3>
+                <div
+                  id="bases-tema"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#bases-accordion"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      El tema de esta edición es «Lo que se llevó el viento».
+                      Los relatos deben ser inéditos, estar escritos en
+                      castellano y tener una extensión máxima de 1.500 palabras.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#bases-formato"
+                    aria-expanded="false"
+                    aria-controls="bases-formato"
+                  >
+                    Formato y plazo
+                  </button>
+                </h3>
+                <div
+                  id="bases-formato"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#bases-accordion"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      Cada participante puede presentar un solo relato, en
+                      formato PDF o DOCX y con un tamaño máximo de 8 MB. El
+                      documento no debe incluir el nombre de la persona autora.
+                    </p>
+                    <p>
+                      El plazo de presentación termina el 28 de febrero de 2027
+                      a las 23:59.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#bases-premios"
+                    aria-expanded="false"
+                    aria-controls="bases-premios"
+                  >
+                    Premios
+                  </button>
+                </h3>
+                <div
+                  id="bases-premios"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#bases-accordion"
+                >
+                  <div class="accordion-body">
+                    <p>Se concederá un premio por categoría:</p>
+                    <ul>
+                      <li>
+                        Adulta: 500 € y la publicación del relato en la
+                        antología de las jornadas.
+                      </li>
+                      <li>
+                        Juvenil: 250 € en libros y la publicación del relato en
+                        la antología.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#bases-jurado"
+                    aria-expanded="false"
+                    aria-controls="bases-jurado"
+                  >
+                    Jurado y fallo
+                  </button>
+                </h3>
+                <div
+                  id="bases-jurado"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#bases-accordion"
+                >
+                  <div class="accordion-body">
+                    <p>
+                      El jurado, presidido por el crítico Pablo Herrero,
+                      valorará la originalidad, el uso del lenguaje y la
+                      relación con el tema. El fallo se hará público en la
+                      clausura de las jornadas y será inapelable.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="registration__section registration__section--form"
+        id="formulario"
+        aria-labelledby="formulario-title"
+      >
+        <div class="container">
+          <div class="registration__narrow">
+            <h2 class="registration__heading" id="formulario-title">
+              Formulario de inscripción
+            </h2>
+            <p class="registration__note">
+              Los campos marcados con <span aria-hidden="true">*</span> son
+              obligatorios.
+            </p>
+
+            <form
+              class="entry-form"
+              name="inscripcion"
+              method="POST"
+              enctype="multipart/form-data"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+            >
+              <input type="hidden" name="form-name" value="inscripcion" />
+
+              <!-- Anti-spam field: hidden from people, filled in by bots -->
+              <p class="visually-hidden">
+                <label>
+                  No rellenes este campo:
+                  <input name="bot-field" tabindex="-1" autocomplete="off" />
+                </label>
+              </p>
+
+              <div class="entry-form__row">
+                <div class="entry-form__field">
+                  <label class="form-label" for="entry-name">
+                    Nombre y apellidos <span aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    class="form-control"
+                    type="text"
+                    id="entry-name"
+                    name="nombre"
+                    autocomplete="name"
+                    required
+                  />
+                  <p class="entry-form__error">
+                    Escribe tu nombre y apellidos.
+                  </p>
+                </div>
+
+                <div class="entry-form__field">
+                  <label class="form-label" for="entry-email">
+                    Correo electrónico <span aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    class="form-control"
+                    type="email"
+                    id="entry-email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                  />
+                  <p class="entry-form__error">
+                    Escribe un correo válido, como nombre@correo.com.
+                  </p>
+                </div>
+              </div>
+
+              <fieldset class="entry-form__field">
+                <legend class="form-label entry-form__legend">
+                  Categoría <span aria-hidden="true">*</span>
+                </legend>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    id="entry-category-youth"
+                    name="categoria"
+                    value="juvenil"
+                    required
+                  />
+                  <label class="form-check-label" for="entry-category-youth">
+                    Juvenil (14–17 años)
+                  </label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    id="entry-category-adult"
+                    name="categoria"
+                    value="adulta"
+                  />
+                  <label class="form-check-label" for="entry-category-adult">
+                    Adulta (18 años o más)
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="entry-form__field">
+                <label class="form-label" for="entry-title">
+                  Título del relato <span aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="form-control"
+                  type="text"
+                  id="entry-title"
+                  name="titulo"
+                  required
+                />
+                <p class="entry-form__error">Escribe el título de tu relato.</p>
+              </div>
+
+              <div class="entry-form__field">
+                <label class="form-label" for="entry-file">
+                  Relato <span aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="form-control"
+                  type="file"
+                  id="entry-file"
+                  name="relato"
+                  accept=".pdf,.docx"
+                  aria-describedby="entry-file-help"
+                  required
+                />
+                <p class="form-text" id="entry-file-help">
+                  PDF o DOCX, máximo 8 MB y sin tu nombre en el documento.
+                </p>
+                <p class="entry-form__error">Adjunta tu relato.</p>
+              </div>
+
+              <fieldset class="entry-form__field">
+                <legend class="form-label entry-form__legend">
+                  Talleres a los que quieres apuntarte (opcional)
+                </legend>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="entry-workshop-poetry"
+                    name="talleres"
+                    value="poesia"
+                  />
+                  <label class="form-check-label" for="entry-workshop-poetry">
+                    Poesía en voz alta · Viernes, 17:00
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="entry-workshop-script"
+                    name="talleres"
+                    value="guion"
+                  />
+                  <label class="form-check-label" for="entry-workshop-script">
+                    Del relato al guion · Sábado, 17:00
+                  </label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="entry-workshop-picturebook"
+                    name="talleres"
+                    value="album"
+                  />
+                  <label
+                    class="form-check-label"
+                    for="entry-workshop-picturebook"
+                  >
+                    Álbum ilustrado · Domingo, 11:00
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="entry-form__field">
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    id="entry-terms"
+                    name="acepto_bases"
+                    value="si"
+                    required
+                  />
+                  <label class="form-check-label" for="entry-terms">
+                    He leído y acepto las
+                    <a href="#bases">bases del concurso</a>
+                    <span aria-hidden="true">*</span>
+                  </label>
+                </div>
+              </div>
+
+              <button
+                class="btn btn-primary btn-lg entry-form__submit"
+                type="submit"
+              >
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                Enviar inscripción
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="registration__section"
+        id="galeria"
+        aria-labelledby="galeria-title"
+      >
+        <div class="container">
+          <h2 class="registration__heading" id="galeria-title">
+            Ediciones anteriores
+          </h2>
+          <ul class="gallery">
+            <li class="gallery__item">
+              <a
+                class="gallery__link glightbox"
+                href="./assets/images/gallery/charla.jpg?width=1200"
+                data-gallery="ediciones"
+                data-description="Charla inaugural"
+              >
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/gallery/charla.jpg?as=webp&width=600
+                    "
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__img"
+                    src="./assets/images/gallery/charla.jpg?width=600"
+                    alt="Una autora habla ante el público en la charla inaugural de la edición anterior"
+                    width="600"
+                    height="450"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="gallery__caption">Charla inaugural</span>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a
+                class="gallery__link glightbox"
+                href="./assets/images/gallery/firma.jpg?width=1200"
+                data-gallery="ediciones"
+                data-description="Firma de libros"
+              >
+                <picture>
+                  <source
+                    srcset="./assets/images/gallery/firma.jpg?as=webp&width=600"
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__img"
+                    src="./assets/images/gallery/firma.jpg?width=600"
+                    alt="Un escritor firma ejemplares de su novela a los lectores"
+                    width="600"
+                    height="450"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="gallery__caption">Firma de libros</span>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a
+                class="gallery__link glightbox"
+                href="./assets/images/gallery/taller.jpg?width=1200"
+                data-gallery="ediciones"
+                data-description="Taller de escritura"
+              >
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/gallery/taller.jpg?as=webp&width=600
+                    "
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__img"
+                    src="./assets/images/gallery/taller.jpg?width=600"
+                    alt="Participantes escribiendo durante un taller de escritura"
+                    width="600"
+                    height="450"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="gallery__caption">Taller de escritura</span>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a
+                class="gallery__link glightbox"
+                href="./assets/images/gallery/publico.jpg?width=1200"
+                data-gallery="ediciones"
+                data-description="El público"
+              >
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/gallery/publico.jpg?as=webp&width=600
+                    "
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__img"
+                    src="./assets/images/gallery/publico.jpg?width=600"
+                    alt="Público atento en la sala principal de la biblioteca"
+                    width="600"
+                    height="450"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="gallery__caption">El público</span>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a
+                class="gallery__link glightbox"
+                href="./assets/images/gallery/libros.jpg?width=1200"
+                data-gallery="ediciones"
+                data-description="Feria del libro"
+              >
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/gallery/libros.jpg?as=webp&width=600
+                    "
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__img"
+                    src="./assets/images/gallery/libros.jpg?width=600"
+                    alt="Mesa con libros de los autores invitados"
+                    width="600"
+                    height="450"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="gallery__caption">Feria del libro</span>
+              </a>
+            </li>
+            <li class="gallery__item">
+              <a
+                class="gallery__link glightbox"
+                href="./assets/images/gallery/lectura.jpg?width=1200"
+                data-gallery="ediciones"
+                data-description="Lectura al aire libre"
+              >
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/gallery/lectura.jpg?as=webp&width=600
+                    "
+                    type="image/webp"
+                  />
+                  <img
+                    class="gallery__img"
+                    src="./assets/images/gallery/lectura.jpg?width=600"
+                    alt="Una persona leyendo en un banco del parque junto a la biblioteca"
+                    width="600"
+                    height="450"
+                    loading="lazy"
+                  />
+                </picture>
+                <span class="gallery__caption">Lectura al aire libre</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <include
+      src="./views/footer.html"
+      locals='{"page": "inscripcion"}'
+    ></include>
+    <script type="module" src="./assets/scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-md" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand site-header__brand" href="./index.html">
+        <i class="fa-solid fa-feather site-header__icon" aria-hidden="true"></i>
+        Palabras al viento
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#main-nav"
+        aria-controls="main-nav"
+        aria-expanded="false"
+        aria-label="Abrir o cerrar el menú"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a
+              class="nav-link site-header__link"
+              href="./ponentes.html"
+              aria-current="{{ page === 'ponentes' ? 'page' : 'false' }}"
+              >Ponentes</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link site-header__link"
+              href="./jornadas.html"
+              aria-current="{{ page === 'jornadas' ? 'page' : 'false' }}"
+              >Las jornadas</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link site-header__link"
+              href="./inscripcion.html"
+              aria-current="{{ page === 'inscripcion' ? 'page' : 'false' }}"
+              >Inscripción</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
